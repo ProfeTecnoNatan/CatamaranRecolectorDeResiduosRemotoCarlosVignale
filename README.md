@@ -20,6 +20,8 @@ Prototipo de catamarán a control remoto diseñado, construido y programado por 
 
 ## 👥 Autoría y Créditos
 * **Autores intelectuales (7.° A):** Alarcon Ore Thiago Lionel, Alvarado Victoria, Arevalo Lucas Braian, Cuenze Simón Dante, De Pablo Mariano, Diaz Dante Alexander, Diaz Bordon Thiago Ivan, Gonzalez Facundo Agustin, Gonzalez Ludmila Esperanza, Goytea Elias, Gutierrez Mia Geraldine, Loza Bastian Eduardo Nicolás, Maidana Luciano Valentin, Mendieta Angeles, Rivero Morena Amelie, Soto Ian Agostino, Soto Aranda Delfina Nicole, Veloso Milo Santino, Villalba Stefania Zoe.
+
+* ### Co-autores
 * **Maestra de grado:** Raquel Magali Medina
 * **Equipo Directivo:** Veronica Paula Brea (Directora), Debora Iris Aguirre (Vicedirectora), Ramirez Maria Eugenia (Secretaria)
 * **Coordinación del área de Tecnologías, Diseño y Programación:** Lic. Laura González
