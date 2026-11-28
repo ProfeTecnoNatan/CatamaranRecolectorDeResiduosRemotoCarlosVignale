@@ -19,14 +19,13 @@ Prototipo de catamarán a control remoto diseñado, construido y programado por 
 * `LICENSE`: Términos de uso bajo licencia abierta Creative Commons.
 
 ## 👥 Autoría y Créditos
-* **Autores intelectuales (7.° A):** Alarcon Ore Thiago Lionel, Alvarado Victoria, Arevalo Lucas Braian, Cuenze Simón Dante, De Pablo Mariano, Diaz Dante Alexander, Diaz Bordon Thiago Ivan, Gonzalez Facundo Agustin, Gonzalez Ludmila Esperanza, Goytea Elias, Gutierrez Mia Geraldine, Loza Bastian Eduardo Nicolás, Maidana Luciano Valentin, Mendieta Angeles, Rivero Morena Amelie, Soto Ian Agostino, Soto Aranda Delfina Nicole, Veloso Milo Santino, Villalba Stefania Zoe.
-
-### Co-autores
-* **Maestra de grado:** Raquel Magali Medina
-* **Equipo Directivo:** Verónica Paula Brea (Directora), Débora Iris Aguirre (Vicedirectora), Ramirez Maria Eugenia (Secretaria)
-* **Coordinación del área de Tecnologías, Diseño y Programación:** Lic. Laura González
-* **Supervisión de Tecnologías, Diseño y Programación:** Bibiana Monica Beer (Titular), Antonieta del Pilar Aguirre Chavarria (Suplente)
-* **Profesor de Tecnologías, Diseño y Programación:** Yonatan Lujan Cardozo
+* **Autores intelectuales (7.° A):** Alarcón Ore Thiago Lionel, Alvarado Victoria, Arévalo Lucas Braian, Cuenze Simón Dante, De Pablo Mariano, Diaz Dante Alexander, Diaz Bordon Thiago Ivan, Gonzalez Facundo Agustin, Gonzalez Ludmila Esperanza, Goytea Elias, Gutiérrez Mia Geraldine, Loza Bastian Eduardo Nicolás, Maidana Luciano Valentin, Mendieta Angeles, Rivero Morena Amelie, Soto Ian Agostino, Soto Aranda Delfina Nicole, Veloso Milo Santino, Villalba Stefania Zoe.
+* **Co-autores:**
+  * **Maestra de grado:** Raquel Magali Medina
+  * **Equipo Directivo:** Verónica Paula Brea (Directora), Débora Iris Aguirre (Vicedirectora), Ramirez Maria Eugenia (Secretaria)
+  * **Coordinación del área de Tecnologías, Diseño y Programación:** Lic. Laura González
+  * **Supervisión de Tecnologías, Diseño y Programación:** Bibiana Monica Beer (Titular), Antonieta del Pilar Aguirre Chavarria (Suplente)
+  * **Profesor de Tecnologías, Diseño y Programación:** Yonatan Lujan Cardozo
 
 ## ⚖️ Licencia
 Este proyecto se distribuye bajo una licencia **Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)**. Si replicás o adaptás este proyecto en tu escuela o comunidad, por favor mencioná a las y los estudiantes y a la institución.
