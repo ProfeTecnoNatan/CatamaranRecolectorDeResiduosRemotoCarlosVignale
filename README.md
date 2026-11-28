@@ -1,4 +1,4 @@
-# 🚤 Catamarán Recolector de Residuos a Control Remoto
+# 🚤 Catamarán Recolector de Residuos a Control Remoto "Carlos R. Vignale"
 
 **E.P.C. N° 02 DE 04 "Carlos R. Vignale"** — 7.° grado "A" (Turno Mañana) | Ciclo Lectivo 2026  
 **Realizado por:** *Las pibas y los pibes de la Boca*  
